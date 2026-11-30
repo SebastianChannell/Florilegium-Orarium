@@ -1286,3 +1286,10 @@ a {
   line-height: 1.4;
   color: inherit;
 }
+
+/* Prevent Safari focus zoom on mobile without disabling pinch-to-zoom. */
+@media (max-width: 768px), (any-pointer: coarse) {
+  .browse-sidebar-content .search input {
+    font-size: 16px;
+  }
+}
