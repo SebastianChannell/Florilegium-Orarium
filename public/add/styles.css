@@ -110,3 +110,11 @@ footer { display: flex; justify-content: center; gap: 8px; padding: 18px 0 4px; 
   .grid.two { grid-template-columns: 1fr 1fr; }
   .language-grid { grid-template-columns: 1fr; }
 }
+
+/* Prevent Safari focus zoom on editable controls; leave toggles unchanged. */
+@media (max-width: 768px), (any-pointer: coarse) {
+  input:not([type="checkbox"]):not([type="radio"]),
+  textarea, select, .language-heading select {
+    font-size: 16px;
+  }
+}
